@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target 'seed2d' in project 'seed2d' (no dependencies)
